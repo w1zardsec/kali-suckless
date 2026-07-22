@@ -8,6 +8,7 @@ sudo apt install libxft-dev libxinerama-dev picom xwallpaper
 ```
 
 install starship
+
 [https://starship.rs](https://starship.rs)
 
 install fonts
@@ -24,4 +25,7 @@ cd ~/.config/suckless
 cd dmenu && sudo make clean install && cd ../dwm && sudo make clean install && cd ../st && sudo make clean install
 cd .. && cp starship/starship.toml ..
 sudo cp xsession/dwm.desktop /usr/share/xsessions/dwm.desktop
+echo 'eval "$(starship init zsh)"' >> ~/.zshrc
+
+echo 'done, now reboot and select dwm'
 ```
