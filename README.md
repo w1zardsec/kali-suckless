@@ -4,11 +4,24 @@ kali linux dwm rice :)
 
 install packages
 ```bash
-sudo apt install libxft-dev libxinerama-dev picom xrandr
+sudo apt install libxft-dev libxinerama-dev picom xwallpaper
 ```
+
+install starship
+[https://starship.rs](https://starship.rs)
 
 install fonts
 ```bash
 wget https://github.com/ryanoasis/nerd-fonts/releases/download/v3.4.0/DepartureMono.zip
 sudo unzip -d /usr/share/fonts/DepartureMono/ DepartureMono.zip
+rm DepartureMono.zip
+```
+
+copy configuration
+```bash
+cd ~/.config && git clone https://github.com/w1zardsec/kali-suckless.git suckless
+cd ~/.config/suckless
+cd dmenu && sudo make clean install && cd ../dwm && sudo make clean install && cd ../st && sudo make clean install
+cd .. && cp starship/starship.toml ..
+sudo cp xsession/dwm.desktop /usr/share/xsessions/dwm.desktop
 ```
