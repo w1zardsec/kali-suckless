@@ -29,3 +29,15 @@ echo 'eval "$(starship init zsh)"' >> ~/.zshrc
 
 echo 'done, now reboot and select dwm'
 ```
+
+### troubleshoot, can't copy and paste between the host and guest
+install `open-vm-tools`
+```bash
+sudo apt install open-vm-tools
+systemctl status vmtoolsd # make sure this service running
+```
+
+
+dwm by default does not run `vmware-user-suid-wrapper`
+
+[https://github.com/vmware/open-vm-tools/issues/447](https://github.com/vmware/open-vm-tools/issues/447)
